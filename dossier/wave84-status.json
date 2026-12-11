@@ -1,0 +1,9 @@
+{
+  "job": "MATERNAL-STAGES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Maternal progression at gestational weeks 10, 22 and 38 in a shared metre-scale chart. Includes the gravid uterine myometrium and amniotic boundary, formed lower uterine segment, occupied endocervix and continuous vaginal tract, maternal spiral-artery and placental-bed paths, and displaced bowel, bladder and diaphragm.",
+  "openScope": "Three synthetic adult maternal teaching stations, located by the physical pubic symphysis, umbilical and inferior xiphoid reference geometry. Fundal coordinates are vertical landmark comparisons, with the GA38 fundus below the xiphoid in this posture. The cohort fundal-height reference uses a tape measurement. Myometrial values and organ positions are modeled comparisons. The uterine cavity is presented as a maternal wall-and-fluid teaching model. The finite and separately enclosed maternal arterial routes represent a small placental sector with relative early narrowing. Vessel inflow crops, endocervical removal and amniotic slab trims are registered teaching controls. Clinical release remains held pending qualified review.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3"
+}

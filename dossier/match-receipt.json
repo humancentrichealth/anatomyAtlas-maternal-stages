@@ -1,0 +1,1372 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3",
+  "handoff_bytes": 58661,
+  "handoff_sha256": "20cf254cb91861ea7ec5efce057f6e337f42ab8206fc97d65c4a040732f9cc14",
+  "checked_at": "2026-11-30T09:58:03.597412+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\selection.json",
+      "bytes": 7467,
+      "sha256": "4021aebefb02e8d4d6da0b17480c4e3d3423d5265c25882f0c55625ef6d6e167",
+      "claimed": "4021aebefb02e8d4d6da0b17480c4e3d3423d5265c25882f0c55625ef6d6e167"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.hmc",
+      "bytes": 82343169,
+      "sha256": "4e11d239215bf538a27794e8b5eb504f7a9807b770990710c648f93b4475ff6e",
+      "claimed": "4e11d239215bf538a27794e8b5eb504f7a9807b770990710c648f93b4475ff6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.hmc",
+      "bytes": 82343169,
+      "sha256": "4e11d239215bf538a27794e8b5eb504f7a9807b770990710c648f93b4475ff6e",
+      "claimed": "4e11d239215bf538a27794e8b5eb504f7a9807b770990710c648f93b4475ff6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\repack.vibe",
+      "bytes": 5917,
+      "sha256": "f5474a4cab80707376bf387b60a6291468129b5a701c3b6f10e05ddce8039ce7",
+      "claimed": "f5474a4cab80707376bf387b60a6291468129b5a701c3b6f10e05ddce8039ce7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\preview\\review-receipt.json",
+      "bytes": 4099,
+      "sha256": "b4211f5452e9de2c7225bb6163d317cc87b60b82afdd346678313c275768af40",
+      "claimed": "b4211f5452e9de2c7225bb6163d317cc87b60b82afdd346678313c275768af40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\topology-and-openings.json",
+      "bytes": 150236,
+      "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+      "claimed": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\native-maternal-stage-morphometry.json",
+      "bytes": 80916,
+      "sha256": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169",
+      "claimed": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\maternal-trimester-skl2-witness.json",
+      "bytes": 10648,
+      "sha256": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d",
+      "claimed": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\hmc-member-sha256.json",
+      "bytes": 9569,
+      "sha256": "0d545f5c0e5d020a92414b33ca0e009dfee146c2dd3ef8900f41763f796b2ad0",
+      "claimed": "0d545f5c0e5d020a92414b33ca0e009dfee146c2dd3ef8900f41763f796b2ad0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\semantic-parity.json",
+      "bytes": 25719,
+      "sha256": "5ac09430e831003552ee5e5b184855d333f6f7c74d590d0ad969ce38c8784708",
+      "claimed": "5ac09430e831003552ee5e5b184855d333f6f7c74d590d0ad969ce38c8784708"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\native-model-validation-receipt.json",
+      "bytes": 5791,
+      "sha256": "0298dc44e2f9e92a4f3e5413b511085f115b37887d6a0dc380afedf6e35360d8",
+      "claimed": "0298dc44e2f9e92a4f3e5413b511085f115b37887d6a0dc380afedf6e35360d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\verify-outputs.log",
+      "bytes": 8538,
+      "sha256": "8c16f7bb992963e9a95392db8db0f618ea72db506b103fcb3a0657ddd61116de",
+      "claimed": "8c16f7bb992963e9a95392db8db0f618ea72db506b103fcb3a0657ddd61116de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict-reopen.log",
+      "bytes": 755,
+      "sha256": "13cc099120a56b5ae2ac736f270422b9791014469e4fe8409ed5ccc48ba4c701",
+      "claimed": "13cc099120a56b5ae2ac736f270422b9791014469e4fe8409ed5ccc48ba4c701"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\model-parameter-ledger.json",
+      "bytes": 8581,
+      "sha256": "a2f456e94f7a4fe3ec28d8fc2b46c4e6a0ab5da09196b3e4ac30c316558531ee",
+      "claimed": "a2f456e94f7a4fe3ec28d8fc2b46c4e6a0ab5da09196b3e4ac30c316558531ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\preview\\front-view-assumed.png",
+      "bytes": 311640,
+      "sha256": "a38b2f5518e0650f01e2ff5b82493fbc6bd8e9178cae5023698f66dec8795563",
+      "claimed": "a38b2f5518e0650f01e2ff5b82493fbc6bd8e9178cae5023698f66dec8795563"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\preview\\side-view-assumed.png",
+      "bytes": 220565,
+      "sha256": "8a2c7f45a85cd17ed65f00283a36681162e7f4c946a30174ecb859d0e848691d",
+      "claimed": "8a2c7f45a85cd17ed65f00283a36681162e7f4c946a30174ecb859d0e848691d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\preview\\three-quarter-view-assumed.png",
+      "bytes": 372617,
+      "sha256": "3d0f32530477bb708658fb00ee61a9343b0c6fdb2de12a332a70306a7ad025f6",
+      "claimed": "3d0f32530477bb708658fb00ee61a9343b0c6fdb2de12a332a70306a7ad025f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.10d",
+      "bytes": 1580608,
+      "sha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d",
+      "claimed": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\whole-56-signed-sampling-surface.10d",
+      "bytes": 448832,
+      "sha256": "f600c37a7c73ee225253a0dcf0e78a486b93d3f027ca810bcbeaf8252a545a70",
+      "claimed": "f600c37a7c73ee225253a0dcf0e78a486b93d3f027ca810bcbeaf8252a545a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.sdfb",
+      "bytes": 381376,
+      "sha256": "dfadedae182a36210fcb4abfde92d9dfc104f873c279f437f9481be3a8093fbd",
+      "claimed": "dfadedae182a36210fcb4abfde92d9dfc104f873c279f437f9481be3a8093fbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\controls\\axial-third-trimester-lower-uterine-segment.json",
+      "bytes": 1065,
+      "sha256": "820e197964ca6c573ee46fa02d3ec8295063ed95f36dc118590a45df74812d7a",
+      "claimed": "820e197964ca6c573ee46fa02d3ec8295063ed95f36dc118590a45df74812d7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\controls\\coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "bytes": 1063,
+      "sha256": "b3c8e2067aa31036887f8bfd748fbd45a9fa9700700963f0bbb9779030ec11f1",
+      "claimed": "b3c8e2067aa31036887f8bfd748fbd45a9fa9700700963f0bbb9779030ec11f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\controls\\midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "bytes": 1418,
+      "sha256": "0cc11a591f62b84790f041ff1ea75998c2136b9f6ad9adae9c3441d9ba4b0e27",
+      "claimed": "0cc11a591f62b84790f041ff1ea75998c2136b9f6ad9adae9c3441d9ba4b0e27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\controls\\sagittal-ga10-registered-stage-fundus-and-cervix.json",
+      "bytes": 1415,
+      "sha256": "78be01e6d8ff1125b4706329ea6def55274d846e6c23f6ded9e6ae6d1b4a9081",
+      "claimed": "78be01e6d8ff1125b4706329ea6def55274d846e6c23f6ded9e6ae6d1b4a9081"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\controls\\sagittal-ga38-registered-stage-fundus-and-cervix.json",
+      "bytes": 1424,
+      "sha256": "026e6f7d2ba7c0cd07a9c27cea584d7557087504a6666fe2041f63a1ebed57ac",
+      "claimed": "026e6f7d2ba7c0cd07a9c27cea584d7557087504a6666fe2041f63a1ebed57ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\whole.vibe",
+      "bytes": 3621135,
+      "sha256": "3a2302f002e4a536b3c234ea45d515b16294e5cdfcf8f729e8ab4f8287dffc0f",
+      "claimed": "3a2302f002e4a536b3c234ea45d515b16294e5cdfcf8f729e8ab4f8287dffc0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\amnion-ga10.10d",
+      "bytes": 281984,
+      "sha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d",
+      "claimed": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\amnion-ga10.sdfb",
+      "bytes": 238528,
+      "sha256": "c77c5adfcb8cb1e6e986017c921d384a2cd3584cc332d44e714e588dac0dcf04",
+      "claimed": "c77c5adfcb8cb1e6e986017c921d384a2cd3584cc332d44e714e588dac0dcf04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga10-upper-amniotic-mantle-offset.json",
+      "bytes": 1466,
+      "sha256": "a62008c91f53efbc936d3f249dd80877ee3627f8ce2f9db90e5d8b2eb47bd2ac",
+      "claimed": "a62008c91f53efbc936d3f249dd80877ee3627f8ce2f9db90e5d8b2eb47bd2ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\amnion-ga10.vibe",
+      "bytes": 74748,
+      "sha256": "03b9f5fe3a362b148ebbe43fcf08cec03bfb1a94d01433897d464b0f930bfc4a",
+      "claimed": "03b9f5fe3a362b148ebbe43fcf08cec03bfb1a94d01433897d464b0f930bfc4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\canal-ga10.10d",
+      "bytes": 1566464,
+      "sha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804",
+      "claimed": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\canal-ga10.sdfb",
+      "bytes": 1531072,
+      "sha256": "53c7e9df1b4d906a66334881f57c3cc78f254bb6e4856d3b3537b69db0aec8d4",
+      "claimed": "53c7e9df1b4d906a66334881f57c3cc78f254bb6e4856d3b3537b69db0aec8d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga10-endocervical-registered-mucus-removal.json",
+      "bytes": 1460,
+      "sha256": "6ef18f865ce8ea04f0fdeda0c76de670fd52a590a5f1b199cc1a368dccdbe185",
+      "claimed": "6ef18f865ce8ea04f0fdeda0c76de670fd52a590a5f1b199cc1a368dccdbe185"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\canal-ga10.vibe",
+      "bytes": 58318,
+      "sha256": "029f213436a07472cc99410e42c36625d9e615196dd5edaa79397ae26c20a3c8",
+      "claimed": "029f213436a07472cc99410e42c36625d9e615196dd5edaa79397ae26c20a3c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\intact-ga10.10d",
+      "bytes": 1589760,
+      "sha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6",
+      "claimed": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\mucus-occupancy-ga10.10d",
+      "bytes": 26496,
+      "sha256": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025",
+      "claimed": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\intact-ga10.sdfb",
+      "bytes": 1531072,
+      "sha256": "86095cb6abc5c7aabc3890e17cc82c6a94b64bbcaa4885db19c175d9b6b6bab9",
+      "claimed": "86095cb6abc5c7aabc3890e17cc82c6a94b64bbcaa4885db19c175d9b6b6bab9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga10-endocervical-intact-mucus.json",
+      "bytes": 1440,
+      "sha256": "622ba60460d773191156b96ad00a1cc635cd978b413831b605fe0bf0df92346b",
+      "claimed": "622ba60460d773191156b96ad00a1cc635cd978b413831b605fe0bf0df92346b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\intact-ga10.vibe",
+      "bytes": 163006,
+      "sha256": "26d91ae9b740aad531d4fdcb6411f8b7e7f509eb8c47f6104de0e182ba9f260a",
+      "claimed": "26d91ae9b740aad531d4fdcb6411f8b7e7f509eb8c47f6104de0e182ba9f260a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\bed-ga10.10d",
+      "bytes": 1923776,
+      "sha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5",
+      "claimed": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\bed-ga10.sdfb",
+      "bytes": 1884736,
+      "sha256": "2523e56c3e7e0eff41f80f006da066b4d0dcee9e8037e6e1f6352ee3380a2292",
+      "claimed": "2523e56c3e7e0eff41f80f006da066b4d0dcee9e8037e6e1f6352ee3380a2292"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\sagittal-ga10-offset-decidual-spiral-chamber.json",
+      "bytes": 1456,
+      "sha256": "87dd57c773c199651a88f59cf2366a4c755bca87619de9e4be9cab588a8af3bb",
+      "claimed": "87dd57c773c199651a88f59cf2366a4c755bca87619de9e4be9cab588a8af3bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\bed-ga10.vibe",
+      "bytes": 186304,
+      "sha256": "3f5277c9f3613b248b1250741e34b53b53e511077afafb526c257182a202b458",
+      "claimed": "3f5277c9f3613b248b1250741e34b53b53e511077afafb526c257182a202b458"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\amnion-ga22.10d",
+      "bytes": 276480,
+      "sha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f",
+      "claimed": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\amnion-ga22.sdfb",
+      "bytes": 244288,
+      "sha256": "d18dcf12a86b9ec684d326e176dd7fa5b77dcd61070493d76d36fa328e162465",
+      "claimed": "d18dcf12a86b9ec684d326e176dd7fa5b77dcd61070493d76d36fa328e162465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga22-upper-amniotic-mantle-offset.json",
+      "bytes": 1467,
+      "sha256": "a7e949d561d0ab686b1e82e77eb6cabd286bb653ab7fe85eae9643617e73e8c5",
+      "claimed": "a7e949d561d0ab686b1e82e77eb6cabd286bb653ab7fe85eae9643617e73e8c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\amnion-ga22.vibe",
+      "bytes": 47851,
+      "sha256": "b702401034c4b9cd299422d7146ba5eaf1930847c8fd3c4e0c7330bb3ef1c8a3",
+      "claimed": "b702401034c4b9cd299422d7146ba5eaf1930847c8fd3c4e0c7330bb3ef1c8a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\canal-ga22.10d",
+      "bytes": 1564160,
+      "sha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231",
+      "claimed": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\canal-ga22.sdfb",
+      "bytes": 1528768,
+      "sha256": "cce8b99d7cd6af77afcd124f3695f7baaaaf2f01cf22928303807081da511b0f",
+      "claimed": "cce8b99d7cd6af77afcd124f3695f7baaaaf2f01cf22928303807081da511b0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga22-endocervical-registered-mucus-removal.json",
+      "bytes": 1447,
+      "sha256": "246d4b31bc01269e5f1a80f0b849da23aa8ac04a81720d0b28413fd5c0f4178d",
+      "claimed": "246d4b31bc01269e5f1a80f0b849da23aa8ac04a81720d0b28413fd5c0f4178d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\canal-ga22.vibe",
+      "bytes": 59462,
+      "sha256": "00aa5e3bbc93896a12309939927e38924df20693024bd587343c85c5f0f659bc",
+      "claimed": "00aa5e3bbc93896a12309939927e38924df20693024bd587343c85c5f0f659bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\intact-ga22.10d",
+      "bytes": 1587456,
+      "sha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078",
+      "claimed": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\mucus-occupancy-ga22.10d",
+      "bytes": 26496,
+      "sha256": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54",
+      "claimed": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\intact-ga22.sdfb",
+      "bytes": 1528768,
+      "sha256": "7f880ed81d6d5477dde841dd665a2c1ff024bcdf6d6a0584739e1db2176a72ee",
+      "claimed": "7f880ed81d6d5477dde841dd665a2c1ff024bcdf6d6a0584739e1db2176a72ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga22-endocervical-intact-mucus.json",
+      "bytes": 1427,
+      "sha256": "ac67195d0e18ebf8f379ab062e9389d43af7b6c1b8b717a87883f20565e3a916",
+      "claimed": "ac67195d0e18ebf8f379ab062e9389d43af7b6c1b8b717a87883f20565e3a916"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\intact-ga22.vibe",
+      "bytes": 151734,
+      "sha256": "a32c8b2fa6ef49f8896e28ac6db676ec970d85da3408cc865998f3fd157e1c3d",
+      "claimed": "a32c8b2fa6ef49f8896e28ac6db676ec970d85da3408cc865998f3fd157e1c3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\bed-ga22.10d",
+      "bytes": 1994112,
+      "sha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a",
+      "claimed": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\bed-ga22.sdfb",
+      "bytes": 1955008,
+      "sha256": "f9afe04bdf997cfac241ff8354640c722b892a5254a91222be1405df878537a9",
+      "claimed": "f9afe04bdf997cfac241ff8354640c722b892a5254a91222be1405df878537a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\sagittal-ga22-offset-decidual-spiral-chamber.json",
+      "bytes": 1457,
+      "sha256": "c8acff45acb54431695bfe9d005156516b0f20093cd5f66e3fd464935e5ac8f6",
+      "claimed": "c8acff45acb54431695bfe9d005156516b0f20093cd5f66e3fd464935e5ac8f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\bed-ga22.vibe",
+      "bytes": 182186,
+      "sha256": "9f7edf45446bc4b1902772689b9ef908081c2ae1f9c594b02ca8fcaf1edb2b7e",
+      "claimed": "9f7edf45446bc4b1902772689b9ef908081c2ae1f9c594b02ca8fcaf1edb2b7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\amnion-ga38.10d",
+      "bytes": 269376,
+      "sha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976",
+      "claimed": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\amnion-ga38.sdfb",
+      "bytes": 248896,
+      "sha256": "88498779bd3eb81a75b0703ebd9ca851a7a94af681f0f6d327d72b0857311b8b",
+      "claimed": "88498779bd3eb81a75b0703ebd9ca851a7a94af681f0f6d327d72b0857311b8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\sagittal-ga38-offset-amniotic-mantle-registered-slab.json",
+      "bytes": 1467,
+      "sha256": "af5f9f04ac92e8cd19f873a3901de007168d51083e1abba9c9ab0a6d1495e41b",
+      "claimed": "af5f9f04ac92e8cd19f873a3901de007168d51083e1abba9c9ab0a6d1495e41b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\amnion-ga38.vibe",
+      "bytes": 23231,
+      "sha256": "9a8d85330fe4d2238dc7b0989f82c557395003468897a6735719bbfe24942a5f",
+      "claimed": "9a8d85330fe4d2238dc7b0989f82c557395003468897a6735719bbfe24942a5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\canal-ga38.10d",
+      "bytes": 1564480,
+      "sha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e",
+      "claimed": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\canal-ga38.sdfb",
+      "bytes": 1529920,
+      "sha256": "e2843fe332123d882681b49a55bff98bdb7ce9f7b87124a4789e461ea0e0249c",
+      "claimed": "e2843fe332123d882681b49a55bff98bdb7ce9f7b87124a4789e461ea0e0249c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga38-endocervical-registered-mucus-removal.json",
+      "bytes": 1447,
+      "sha256": "a20dd16b6cdd2a1f0d984954ef06685033e2a1b95bdaf25fdb6f4d073c274da3",
+      "claimed": "a20dd16b6cdd2a1f0d984954ef06685033e2a1b95bdaf25fdb6f4d073c274da3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\canal-ga38.vibe",
+      "bytes": 56910,
+      "sha256": "1c97a3449394e57252edc8b12c51e1e2d3cfb324908923ee740db5c984f83eaa",
+      "claimed": "1c97a3449394e57252edc8b12c51e1e2d3cfb324908923ee740db5c984f83eaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\intact-ga38.10d",
+      "bytes": 1587776,
+      "sha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079",
+      "claimed": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\mucus-occupancy-ga38.10d",
+      "bytes": 26496,
+      "sha256": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae",
+      "claimed": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\intact-ga38.sdfb",
+      "bytes": 1529920,
+      "sha256": "c169b88d530508d2c891eff57d049c6f688493e1559b5e1e2aa9ee97e831188b",
+      "claimed": "c169b88d530508d2c891eff57d049c6f688493e1559b5e1e2aa9ee97e831188b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\axial-ga38-endocervical-intact-mucus.json",
+      "bytes": 1427,
+      "sha256": "fe3df2a2e80fdfdb98753a5be94b35390b99292f8e84c1b86a19034f9598e697",
+      "claimed": "fe3df2a2e80fdfdb98753a5be94b35390b99292f8e84c1b86a19034f9598e697"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\intact-ga38.vibe",
+      "bytes": 159068,
+      "sha256": "7e645ff6a0319ee24bd387009cca126609d10b2f8a0ba89b3240d8d0c3e93ad4",
+      "claimed": "7e645ff6a0319ee24bd387009cca126609d10b2f8a0ba89b3240d8d0c3e93ad4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\bed-ga38.10d",
+      "bytes": 2007168,
+      "sha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012",
+      "claimed": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\bed-ga38.sdfb",
+      "bytes": 1964224,
+      "sha256": "45fba3846113e2a6a54235cf46716a3d8142ddbd5ae16dd06064ab672105a817",
+      "claimed": "45fba3846113e2a6a54235cf46716a3d8142ddbd5ae16dd06064ab672105a817"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\scored\\sagittal-ga38-offset-decidual-spiral-chamber.json",
+      "bytes": 1457,
+      "sha256": "97fd9d969578d85524d7d3fc96e7d29a845f348a8d4a2bc13650e3b495095c55",
+      "claimed": "97fd9d969578d85524d7d3fc96e7d29a845f348a8d4a2bc13650e3b495095c55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\authoring\\bed-ga38.vibe",
+      "bytes": 122314,
+      "sha256": "9bc5dc01716c2401a12845669df79ee9510ab8ac3cd8c170222c300a8d4bd58e",
+      "claimed": "9bc5dc01716c2401a12845669df79ee9510ab8ac3cd8c170222c300a8d4bd58e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\registered-panels\\maternal-ga10-same-scale.10d",
+      "bytes": 398784,
+      "sha256": "8a0babc7991b05033f9ffb36a9756eb77c8daa4e69dfd53bd42c266b297461d5",
+      "claimed": "8a0babc7991b05033f9ffb36a9756eb77c8daa4e69dfd53bd42c266b297461d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\registered-panels\\maternal-ga22-same-scale.10d",
+      "bytes": 399104,
+      "sha256": "a80d0a6944f6a0e4736183f7f1b811b9570d175597bda355c308eea8aa7f5cc3",
+      "claimed": "a80d0a6944f6a0e4736183f7f1b811b9570d175597bda355c308eea8aa7f5cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\registered-panels\\maternal-ga38-same-scale.10d",
+      "bytes": 400448,
+      "sha256": "616f2611172138ffaf46d39cbb782da1fb927eda7fc6d17eb63ac7d6603b25b5",
+      "claimed": "616f2611172138ffaf46d39cbb782da1fb927eda7fc6d17eb63ac7d6603b25b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\element.n3",
+      "bytes": 51264,
+      "sha256": "331bd6614fcbfe163e7bba47a65c7e2d4b5e02c3cbd0a1246bb32807fcc0bf27",
+      "claimed": "331bd6614fcbfe163e7bba47a65c7e2d4b5e02c3cbd0a1246bb32807fcc0bf27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\element.shacl.ttl",
+      "bytes": 939,
+      "sha256": "705ffb123f967b3fbd32fce3bc4c2eefd401f2c963295b00d22c86a8f4e8c824",
+      "claimed": "705ffb123f967b3fbd32fce3bc4c2eefd401f2c963295b00d22c86a8f4e8c824"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\element.rules.n3",
+      "bytes": 607,
+      "sha256": "a4dc022ae8fa991f0aed4266f42ae064712be6b45f6d9b74275703491b2d682a",
+      "claimed": "a4dc022ae8fa991f0aed4266f42ae064712be6b45f6d9b74275703491b2d682a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\element.shex",
+      "bytes": 330,
+      "sha256": "d478809147ffb216baf5f2ee08f60f38f8c711449fa74f9bf7dd0346f0d4401f",
+      "claimed": "d478809147ffb216baf5f2ee08f60f38f8c711449fa74f9bf7dd0346f0d4401f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\manifest.q42.yaml",
+      "bytes": 919,
+      "sha256": "da9e34c5fa7fe561210b6ee5b740e9102fe439c4e042c5bb8660c06c9c84605e",
+      "claimed": "da9e34c5fa7fe561210b6ee5b740e9102fe439c4e042c5bb8660c06c9c84605e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\element.q42",
+      "bytes": 11980,
+      "sha256": "f6452b969bc1dff6d8cc23a1349079d88207f1f86ad5650e2827f73ef9233c79",
+      "claimed": "f6452b969bc1dff6d8cc23a1349079d88207f1f86ad5650e2827f73ef9233c79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.q42",
+      "bytes": 11980,
+      "sha256": "eb92b755e824a395ee38cf85870d1e8cad025f0bb6e4a77145b23dd856282b43",
+      "claimed": "eb92b755e824a395ee38cf85870d1e8cad025f0bb6e4a77145b23dd856282b43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\native-maternal-stage-morphometry.json",
+      "bytes": 80916,
+      "sha256": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169",
+      "claimed": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\topology-and-openings.json",
+      "bytes": 150236,
+      "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+      "claimed": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\maternal-trimester-skl2-witness.json",
+      "bytes": 10648,
+      "sha256": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d",
+      "claimed": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\semantic-parity.json",
+      "bytes": 25719,
+      "sha256": "5ac09430e831003552ee5e5b184855d333f6f7c74d590d0ad969ce38c8784708",
+      "claimed": "5ac09430e831003552ee5e5b184855d333f6f7c74d590d0ad969ce38c8784708"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\source-evidence\\native-mucus-normalized-depth.json",
+      "bytes": 1970,
+      "sha256": "705f37fe63269cea1d0564976eceba4ba44729f2b5dde166a8edbd852f1ad5ff",
+      "claimed": "705f37fe63269cea1d0564976eceba4ba44729f2b5dde166a8edbd852f1ad5ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\export\\registered-stations-and-routes.json",
+      "bytes": 29862,
+      "sha256": "897809e783097a7ce474e27d9bd5e9854f22e7c0b3b0f02609732a53c35a68e8",
+      "claimed": "897809e783097a7ce474e27d9bd5e9854f22e7c0b3b0f02609732a53c35a68e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\author.py",
+      "bytes": 24151,
+      "sha256": "303cdff177e2c9b04795ee06ab8737453f5e9ddff6f40b57b3313b9b0206d425",
+      "claimed": "303cdff177e2c9b04795ee06ab8737453f5e9ddff6f40b57b3313b9b0206d425"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\local_carriers.py",
+      "bytes": 6454,
+      "sha256": "3b8613a40844368f1d9a51926a59c4764fbd4a3099b6139128070e941bbe3b06",
+      "claimed": "3b8613a40844368f1d9a51926a59c4764fbd4a3099b6139128070e941bbe3b06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\measure.py",
+      "bytes": 7908,
+      "sha256": "11f01333d0b09ccb08e3fc360e4af434ee3d2ce9f8382b6ab2f9159641ecd0a8",
+      "claimed": "11f01333d0b09ccb08e3fc360e4af434ee3d2ce9f8382b6ab2f9159641ecd0a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native_cut_evidence_measured_depth.py",
+      "bytes": 9214,
+      "sha256": "2b0ce94fb09b40ff8c1a13892b970a2d259aa366c18e44d4936d5884f7eaf394",
+      "claimed": "2b0ce94fb09b40ff8c1a13892b970a2d259aa366c18e44d4936d5884f7eaf394"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\package_measured_depth.py",
+      "bytes": 22201,
+      "sha256": "7d04503d0b0f887f7ab428a2fa12dcabe85f4bdc230884c4e9e5abe9a8b68ebb",
+      "claimed": "7d04503d0b0f887f7ab428a2fa12dcabe85f4bdc230884c4e9e5abe9a8b68ebb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\physical.py",
+      "bytes": 1691,
+      "sha256": "eae3587024465047fb4c482fa42124f2b13267764f3aeb8d0cb7e9fef3bdbcab",
+      "claimed": "eae3587024465047fb4c482fa42124f2b13267764f3aeb8d0cb7e9fef3bdbcab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\cap_geometry.py",
+      "bytes": 8888,
+      "sha256": "bbcc1611edb0de81cccd35b93f4a4af36a68e4988f6a1f507c18f5dbbc2f048d",
+      "claimed": "bbcc1611edb0de81cccd35b93f4a4af36a68e4988f6a1f507c18f5dbbc2f048d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native_helpers.py",
+      "bytes": 25224,
+      "sha256": "1e4a828e4fdc933e945f598173f6f9e14b57942728c67ea638215dd4cd0e2a5e",
+      "claimed": "1e4a828e4fdc933e945f598173f6f9e14b57942728c67ea638215dd4cd0e2a5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave59\\dig-enteric-wall-r2\\author.py",
+      "bytes": 69094,
+      "sha256": "6730412695aa7654062e69a7164cc4980c51338a4cfcbbc7d1333dc970e8ff58",
+      "claimed": "6730412695aa7654062e69a7164cc4980c51338a4cfcbbc7d1333dc970e8ff58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave62\\maternal-gravid-uterus-r2\\canonical\\export\\element.q42",
+      "bytes": 9325,
+      "sha256": "8898d6819409ddc821fc517ce349b335f9487e61c9315df40891790ebfcdabf2",
+      "claimed": "8898d6819409ddc821fc517ce349b335f9487e61c9315df40891790ebfcdabf2"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-83-dispatch\\wave-roster.json",
+      "bytes": 16324,
+      "sha256": "60ff729f2b77f9ab0434d0cbb4816ecff2263a9638bba2f0d335540071c04fbb",
+      "claimed": "60ff729f2b77f9ab0434d0cbb4816ecff2263a9638bba2f0d335540071c04fbb"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-81\\active-release.json",
+      "bytes": 1233139,
+      "sha256": "d75d97ab705df4c70c40bf0634885baf2f98b52a57695ae00f0270c97ae2ed74",
+      "claimed": "d75d97ab705df4c70c40bf0634885baf2f98b52a57695ae00f0270c97ae2ed74"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-83-dispatch\\regional-sources.json",
+      "bytes": 11018,
+      "sha256": "b57c7f31a48e139f74f58775c70d43c7d5e51d8026d31e0d6dbfcf81dd14bea4",
+      "claimed": "b57c7f31a48e139f74f58775c70d43c7d5e51d8026d31e0d6dbfcf81dd14bea4"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-81\\evidence\\packages\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.10d",
+      "bytes": 458048,
+      "sha256": "00fd1c93ff3d147ac3098efca136a06a54562c4f11109f25c023bbf10456cc34",
+      "claimed": "00fd1c93ff3d147ac3098efca136a06a54562c4f11109f25c023bbf10456cc34"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-81\\evidence\\packages\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.hmc",
+      "bytes": 9973793,
+      "sha256": "1b0959c76bfcb54f0324cb9d80c0f15bb8ec504ce6dfe290ee2e987d3ff59baf",
+      "claimed": "1b0959c76bfcb54f0324cb9d80c0f15bb8ec504ce6dfe290ee2e987d3ff59baf"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-81\\evidence\\packages\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.sdfb",
+      "bytes": 323776,
+      "sha256": "9ba79652b621ab80bd3e5576e4c1b979c9cdd52e842b60694229abeafcecae1e",
+      "claimed": "9ba79652b621ab80bd3e5576e4c1b979c9cdd52e842b60694229abeafcecae1e"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-81\\evidence\\packages\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2\\element.q42",
+      "bytes": 9325,
+      "sha256": "8898d6819409ddc821fc517ce349b335f9487e61c9315df40891790ebfcdabf2",
+      "claimed": "8898d6819409ddc821fc517ce349b335f9487e61c9315df40891790ebfcdabf2"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-81\\evidence\\packages\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2\\maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.q42",
+      "bytes": 9325,
+      "sha256": "463449fb5e1ca4a3a591d6f7957462236787745817afe06af616bdbd44f4b0c5",
+      "claimed": "463449fb5e1ca4a3a591d6f7957462236787745817afe06af616bdbd44f4b0c5"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.hmc",
+      "bytes": 82309643,
+      "sha256": "7dc4b0a8ce93c3101e378321e1027d0c51bfbe570c0b2227532f23bcb0bbddaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-k\\coarse-probe\\source.hmc",
+      "bytes": 1398117,
+      "sha256": "98c49e6e35494423d0291aeb0ea0f1a672173c513021dc55854fdba6ea05d44c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-k\\whole\\source.hmc",
+      "bytes": 6087517,
+      "sha256": "0857dd4568b68b6e79dadcc6679730eb6e134abcc8c892670ff5ad5a89408658"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-i\\bed-ga38\\source.hmc",
+      "bytes": 4122774,
+      "sha256": "427536a295f2354b849ad4d00611041ca656b3d137faebc2dfff408fa4f63fe9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-h\\whole\\source.hmc",
+      "bytes": 4957014,
+      "sha256": "d6826d087d24552b0b1f842ae87dac10bd07a5d2c2c78d7846b3fe7224f1f503"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-f\\amnion-ga38\\source.hmc",
+      "bytes": 563369,
+      "sha256": "ff09f95cc0fe01c5a78c7f7c70c285f375cefaf17b71e2b558d27c9b2a6d3d4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\amnion-ga10\\source.hmc",
+      "bytes": 620683,
+      "sha256": "b8ed3cf63b8726d31f26b56ce3082c6a21c26c5404edc354a1797b5e03a8ab62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\amnion-ga22\\source.hmc",
+      "bytes": 592007,
+      "sha256": "a863744f5eb034bf462700238d89cdacfb7957adeaaf1f98d6a90d63f9b71632"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\amnion-ga38\\source.hmc",
+      "bytes": 587910,
+      "sha256": "f9c5dd2dbc2a22911c2a3cb14ed2fb9a046cd5b00e8fab16f1ae0d990685e5f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\bed-ga10\\source.hmc",
+      "bytes": 4016282,
+      "sha256": "9c6576989b7a80d6aca31cd9d9ad11e8482b120cb79a4a4a469f6cff4fc605fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\bed-ga22\\source.hmc",
+      "bytes": 4151443,
+      "sha256": "8f1f069392120da1af92616afd4444443fb252e8af17f05313958c101686ff83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\bed-ga38\\source.hmc",
+      "bytes": 4180122,
+      "sha256": "8de12a7de787de75e192a8edf2f3319999b320df0066d84160b6e4b1ae1cb294"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\canal-ga10\\source.hmc",
+      "bytes": 3180710,
+      "sha256": "df727c40ecc4194153ebceb984ec06ebf1c45518b3e33efc94e0d60aed0d029e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\canal-ga22\\source.hmc",
+      "bytes": 3176601,
+      "sha256": "d5868237a01cea7c8b2fa27988a87022bb8a9ba153ca51a9c70e8124e8e3eeb7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\canal-ga38\\source.hmc",
+      "bytes": 3172506,
+      "sha256": "167eb994508d8d38590be3d88f303566586beb21a4c3131da6c7d5be5dfc77b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga10\\source.hmc",
+      "bytes": 3337225,
+      "sha256": "add7a25b0a6615723fc8d4dacac45b8b1c3322fd22f97b9555d22caba13fdbf5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga22\\source.hmc",
+      "bytes": 3324927,
+      "sha256": "65f7aa26209b54d2741e58888e31e8e18c3981dbdef75cf81355f33a3cd7f510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga38\\source.hmc",
+      "bytes": 3329028,
+      "sha256": "70bd233b254b79a1941fb98324b1a955a72d7493648de3f7eed9df9bbcfd9765"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\probe-10\\source.hmc",
+      "bytes": 1381713,
+      "sha256": "1b968654513c8ddf077590b3106dca9d4b9f755a62563f33deb91ad9669c291a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\probe-22\\source.hmc",
+      "bytes": 1357142,
+      "sha256": "e60274b190e795f4864dbc1f3ecbf02e057acefe7c46b59ad7974cc69e2c2777"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\probe-38\\source.hmc",
+      "bytes": 1344854,
+      "sha256": "70b1445601d9ca423f567ec2388ff6d38f0889257056c87d9d25d9d9539c7069"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-b\\probe-10\\source.hmc",
+      "bytes": 1348953,
+      "sha256": "0f8a4ce73e31e408de63bf57d2a652ee050af6d127933a76832a8de99e6f2738"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-b\\probe-22\\source.hmc",
+      "bytes": 1324365,
+      "sha256": "4a7ad846ca90dc7d31e8df8dde0b1e150c139972b2a71ecadb395a159b8a0107"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-b\\probe-38\\source.hmc",
+      "bytes": 1316178,
+      "sha256": "6012df351b87ad10d092102d96407099bfdc403f6f53cc15706d455027914c36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-a\\probe-10\\source.hmc",
+      "bytes": 1279310,
+      "sha256": "6f68b98b4fc7439a348d8757a2e25b1d7ba6c935e8df37699ea609203ca815ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-a\\probe-22\\source.hmc",
+      "bytes": 1254740,
+      "sha256": "5a21dfe4990a3372c069eb4605ef4fe0b5097dba1f4264ae40d148916ca651b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-a\\probe-38\\source.hmc",
+      "bytes": 1250644,
+      "sha256": "57053a104113dc93e62b2becb271bfdc62170a11d152a74bf93ef8e84f749bdf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.hmc",
+      "bytes": 82309643,
+      "sha256": "7dc4b0a8ce93c3101e378321e1027d0c51bfbe570c0b2227532f23bcb0bbddaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-k\\whole\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.10d",
+      "bytes": 1580608,
+      "sha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-k\\whole\\export\\whole-56-signed-sampling-surface.10d",
+      "bytes": 448832,
+      "sha256": "f600c37a7c73ee225253a0dcf0e78a486b93d3f027ca810bcbeaf8252a545a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-k\\coarse-probe\\export\\coarse-probe.10d",
+      "bytes": 448832,
+      "sha256": "b91d68630fa0801513313a933f32b05b3999497218d4d50b581d60e8d106dbcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-i\\bed-ga38\\export\\bed-ga38.10d",
+      "bytes": 2007168,
+      "sha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-h\\whole\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.10d",
+      "bytes": 1579456,
+      "sha256": "fc4027785153c09ef4770f3e8a61aae4b33bb104a8af901db7f42e480e0859be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-h\\whole\\export\\whole-56-signed-sampling-surface.10d",
+      "bytes": 251520,
+      "sha256": "acc4a7238db4f58563295baa90ce8b5fb1cf5c4140c698f81a0c775cde2c9152"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-f\\amnion-ga38\\export\\amnion-ga38.10d",
+      "bytes": 269376,
+      "sha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\probe-38\\export\\probe-38.10d",
+      "bytes": 400448,
+      "sha256": "616f2611172138ffaf46d39cbb782da1fb927eda7fc6d17eb63ac7d6603b25b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\probe-22\\export\\probe-22.10d",
+      "bytes": 399104,
+      "sha256": "a80d0a6944f6a0e4736183f7f1b811b9570d175597bda355c308eea8aa7f5cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\probe-10\\export\\probe-10.10d",
+      "bytes": 398784,
+      "sha256": "8a0babc7991b05033f9ffb36a9756eb77c8daa4e69dfd53bd42c266b297461d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga38\\export\\intact-ga38.10d",
+      "bytes": 1587776,
+      "sha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga38\\export\\mucus-occupancy-ga38.10d",
+      "bytes": 26496,
+      "sha256": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga22\\export\\intact-ga22.10d",
+      "bytes": 1587456,
+      "sha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga22\\export\\mucus-occupancy-ga22.10d",
+      "bytes": 26496,
+      "sha256": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga10\\export\\intact-ga10.10d",
+      "bytes": 1589760,
+      "sha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\intact-ga10\\export\\mucus-occupancy-ga10.10d",
+      "bytes": 26496,
+      "sha256": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\canal-ga38\\export\\canal-ga38.10d",
+      "bytes": 1564480,
+      "sha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\canal-ga22\\export\\canal-ga22.10d",
+      "bytes": 1564160,
+      "sha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\canal-ga10\\export\\canal-ga10.10d",
+      "bytes": 1566464,
+      "sha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\bed-ga38\\export\\bed-ga38.10d",
+      "bytes": 2010496,
+      "sha256": "6271eec8c1e2c0cbdfe28950ddc9c77b2a5f41ad4853a972639b959ff36cba5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\bed-ga22\\export\\bed-ga22.10d",
+      "bytes": 1994112,
+      "sha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\bed-ga10\\export\\bed-ga10.10d",
+      "bytes": 1923776,
+      "sha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\amnion-ga38\\export\\amnion-ga38.10d",
+      "bytes": 275072,
+      "sha256": "0ffc3b1328eb8a1b3c7af89f4d24127bcc33f8f9de39db7747bf611a382a9b49"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\amnion-ga22\\export\\amnion-ga22.10d",
+      "bytes": 276480,
+      "sha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-c\\amnion-ga10\\export\\amnion-ga10.10d",
+      "bytes": 281984,
+      "sha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-b\\probe-38\\export\\probe-38.10d",
+      "bytes": 389184,
+      "sha256": "b0d2ece98aa6c6aad2eb1bcddd20f49f5bb83d2e1b09913cb53e05ad4fbed131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-b\\probe-22\\export\\probe-22.10d",
+      "bytes": 387840,
+      "sha256": "de8a872bbe0f15dd16f19cee61ce71c5d5e5130e4fc7742a12fae90a770cee41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-b\\probe-10\\export\\probe-10.10d",
+      "bytes": 387520,
+      "sha256": "e0fc6e283dea50af58b1a5ea1848b19a72bd35ac262e5059d32353cee1524eb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-a\\probe-38\\export\\probe-38.10d",
+      "bytes": 370240,
+      "sha256": "5f7c1fb015608b376fa3cd3033fc1376da07659200612a8615fb52b8d1968820"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-a\\probe-22\\export\\probe-22.10d",
+      "bytes": 366208,
+      "sha256": "298bcc686ace06abdf84427a4c304a744ab3f4d39e9410ae8f76b04a56495527"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-a\\probe-10\\export\\probe-10.10d",
+      "bytes": 365952,
+      "sha256": "b4d8d403ca573db6966dfd800802120d3e88fad501838f9e48ea9c30e65b77cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\amnion-ga10.10d",
+      "bytes": 281984,
+      "sha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\amnion-ga22.10d",
+      "bytes": 276480,
+      "sha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\amnion-ga38.10d",
+      "bytes": 269376,
+      "sha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\bed-ga10.10d",
+      "bytes": 1923776,
+      "sha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\bed-ga22.10d",
+      "bytes": 1994112,
+      "sha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\bed-ga38.10d",
+      "bytes": 2007168,
+      "sha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\canal-ga10.10d",
+      "bytes": 1566464,
+      "sha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\canal-ga22.10d",
+      "bytes": 1564160,
+      "sha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\canal-ga38.10d",
+      "bytes": 1564480,
+      "sha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\intact-ga10.10d",
+      "bytes": 1589760,
+      "sha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\intact-ga22.10d",
+      "bytes": 1587456,
+      "sha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\intact-ga38.10d",
+      "bytes": 1587776,
+      "sha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.10d",
+      "bytes": 1580608,
+      "sha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\mucus-occupancy-ga10.10d",
+      "bytes": 26496,
+      "sha256": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\mucus-occupancy-ga22.10d",
+      "bytes": 26496,
+      "sha256": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\mucus-occupancy-ga38.10d",
+      "bytes": 26496,
+      "sha256": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\whole-56-signed-sampling-surface.10d",
+      "bytes": 448832,
+      "sha256": "f600c37a7c73ee225253a0dcf0e78a486b93d3f027ca810bcbeaf8252a545a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\registered-panels\\maternal-ga10-same-scale.10d",
+      "bytes": 398784,
+      "sha256": "8a0babc7991b05033f9ffb36a9756eb77c8daa4e69dfd53bd42c266b297461d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\registered-panels\\maternal-ga22-same-scale.10d",
+      "bytes": 399104,
+      "sha256": "a80d0a6944f6a0e4736183f7f1b811b9570d175597bda355c308eea8aa7f5cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\registered-panels\\maternal-ga38-same-scale.10d",
+      "bytes": 400448,
+      "sha256": "616f2611172138ffaf46d39cbb782da1fb927eda7fc6d17eb63ac7d6603b25b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\amnion-ga10.10d",
+      "bytes": 281984,
+      "sha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\amnion-ga22.10d",
+      "bytes": 276480,
+      "sha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\amnion-ga38.10d",
+      "bytes": 269376,
+      "sha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\bed-ga10.10d",
+      "bytes": 1923776,
+      "sha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\bed-ga22.10d",
+      "bytes": 1994112,
+      "sha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\bed-ga38.10d",
+      "bytes": 2007168,
+      "sha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\canal-ga10.10d",
+      "bytes": 1566464,
+      "sha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\canal-ga22.10d",
+      "bytes": 1564160,
+      "sha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\canal-ga38.10d",
+      "bytes": 1564480,
+      "sha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\intact-ga10.10d",
+      "bytes": 1589760,
+      "sha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\intact-ga22.10d",
+      "bytes": 1587456,
+      "sha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\intact-ga38.10d",
+      "bytes": 1587776,
+      "sha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.10d",
+      "bytes": 1580608,
+      "sha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\mucus-occupancy-ga10.10d",
+      "bytes": 26496,
+      "sha256": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\mucus-occupancy-ga22.10d",
+      "bytes": 26496,
+      "sha256": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\mucus-occupancy-ga38.10d",
+      "bytes": 26496,
+      "sha256": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\whole-56-signed-sampling-surface.10d",
+      "bytes": 448832,
+      "sha256": "f600c37a7c73ee225253a0dcf0e78a486b93d3f027ca810bcbeaf8252a545a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\amnion-ga10.10d",
+      "bytes": 281984,
+      "sha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\amnion-ga22.10d",
+      "bytes": 276480,
+      "sha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\amnion-ga38.10d",
+      "bytes": 269376,
+      "sha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\bed-ga10.10d",
+      "bytes": 1923776,
+      "sha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\bed-ga22.10d",
+      "bytes": 1994112,
+      "sha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\bed-ga38.10d",
+      "bytes": 2007168,
+      "sha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\canal-ga10.10d",
+      "bytes": 1566464,
+      "sha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\canal-ga22.10d",
+      "bytes": 1564160,
+      "sha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\canal-ga38.10d",
+      "bytes": 1564480,
+      "sha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\intact-ga10.10d",
+      "bytes": 1589760,
+      "sha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\intact-ga22.10d",
+      "bytes": 1587456,
+      "sha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\intact-ga38.10d",
+      "bytes": 1587776,
+      "sha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\mucus-occupancy-ga10.10d",
+      "bytes": 26496,
+      "sha256": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\mucus-occupancy-ga22.10d",
+      "bytes": 26496,
+      "sha256": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\mucus-occupancy-ga38.10d",
+      "bytes": 26496,
+      "sha256": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\whole-56-signed-sampling-surface.10d",
+      "bytes": 448832,
+      "sha256": "f600c37a7c73ee225253a0dcf0e78a486b93d3f027ca810bcbeaf8252a545a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\registered-panels\\maternal-ga10-same-scale.10d",
+      "bytes": 398784,
+      "sha256": "8a0babc7991b05033f9ffb36a9756eb77c8daa4e69dfd53bd42c266b297461d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\registered-panels\\maternal-ga22-same-scale.10d",
+      "bytes": 399104,
+      "sha256": "a80d0a6944f6a0e4736183f7f1b811b9570d175597bda355c308eea8aa7f5cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\registered-panels\\maternal-ga38-same-scale.10d",
+      "bytes": 400448,
+      "sha256": "616f2611172138ffaf46d39cbb782da1fb927eda7fc6d17eb63ac7d6603b25b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\registered-panels\\maternal-ga10-same-scale.10d",
+      "bytes": 398784,
+      "sha256": "8a0babc7991b05033f9ffb36a9756eb77c8daa4e69dfd53bd42c266b297461d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\registered-panels\\maternal-ga22-same-scale.10d",
+      "bytes": 399104,
+      "sha256": "a80d0a6944f6a0e4736183f7f1b811b9570d175597bda355c308eea8aa7f5cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\registered-panels\\maternal-ga38-same-scale.10d",
+      "bytes": 400448,
+      "sha256": "616f2611172138ffaf46d39cbb782da1fb927eda7fc6d17eb63ac7d6603b25b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\element.q42",
+      "bytes": 11201,
+      "sha256": "f7c5fca2caf573f6328f8e59e6c1c98beb20a293fbc2103e024807d55612cb7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.q42",
+      "bytes": 11201,
+      "sha256": "a7d175c77762a1c7e1f8a217c4e1defbae83c3bc1b1ea81849489aad65b2a3a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k-measured-depth\\element.q42",
+      "bytes": 11980,
+      "sha256": "c7492d210b8be945f3e33348ce1b36417084080d52da14b48b3c0aa26555a67b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\element.q42",
+      "bytes": 11980,
+      "sha256": "f6452b969bc1dff6d8cc23a1349079d88207f1f86ad5650e2827f73ef9233c79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.q42",
+      "bytes": 11980,
+      "sha256": "eb92b755e824a395ee38cf85870d1e8cad025f0bb6e4a77145b23dd856282b43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\element.q42",
+      "bytes": 11980,
+      "sha256": "f6452b969bc1dff6d8cc23a1349079d88207f1f86ad5650e2827f73ef9233c79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.q42",
+      "bytes": 11980,
+      "sha256": "eb92b755e824a395ee38cf85870d1e8cad025f0bb6e4a77145b23dd856282b43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\element.q42",
+      "bytes": 11201,
+      "sha256": "f7c5fca2caf573f6328f8e59e6c1c98beb20a293fbc2103e024807d55612cb7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.q42",
+      "bytes": 11201,
+      "sha256": "a7d175c77762a1c7e1f8a217c4e1defbae83c3bc1b1ea81849489aad65b2a3a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\element.q42",
+      "bytes": 11201,
+      "sha256": "f7c5fca2caf573f6328f8e59e6c1c98beb20a293fbc2103e024807d55612cb7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-k\\whole\\export\\controls\\midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "bytes": 1418,
+      "sha256": "0cc11a591f62b84790f041ff1ea75998c2136b9f6ad9adae9c3441d9ba4b0e27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-h\\whole\\export\\controls\\midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "bytes": 1418,
+      "sha256": "27e4b5c8858546347b46a3178c2e45d2d3e1273aa9e5884af9f49412ad0b4767"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\controls\\midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "bytes": 1418,
+      "sha256": "0cc11a591f62b84790f041ff1ea75998c2136b9f6ad9adae9c3441d9ba4b0e27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\controls\\midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "bytes": 1418,
+      "sha256": "0cc11a591f62b84790f041ff1ea75998c2136b9f6ad9adae9c3441d9ba4b0e27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\controls\\midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "bytes": 1418,
+      "sha256": "0cc11a591f62b84790f041ff1ea75998c2136b9f6ad9adae9c3441d9ba4b0e27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-k\\whole\\export\\controls\\coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "bytes": 1063,
+      "sha256": "b3c8e2067aa31036887f8bfd748fbd45a9fa9700700963f0bbb9779030ec11f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\native-h\\whole\\export\\controls\\coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "bytes": 1063,
+      "sha256": "77e2c7320b9871ef7e5dce1737bc90670e120781040f60b60cb2914ed21752cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\depth-r1\\strict\\export\\controls\\coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "bytes": 1063,
+      "sha256": "b3c8e2067aa31036887f8bfd748fbd45a9fa9700700963f0bbb9779030ec11f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\strict\\export\\controls\\coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "bytes": 1063,
+      "sha256": "b3c8e2067aa31036887f8bfd748fbd45a9fa9700700963f0bbb9779030ec11f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\maternal-stages-t1-t2-t3-complete-r3\\canonical-native-k\\export\\controls\\coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "bytes": 1063,
+      "sha256": "b3c8e2067aa31036887f8bfd748fbd45a9fa9700700963f0bbb9779030ec11f1"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

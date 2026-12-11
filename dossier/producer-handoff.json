@@ -1,0 +1,1047 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "MATERNAL-STAGES",
+  "jobIds": [
+    "MATERNAL-STAGES"
+  ],
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3",
+  "producer": "w83-p2-maternal-stages-t1-t2-t3-complete",
+  "wave": 83,
+  "scope": "Maternal progression at gestational weeks 10, 22 and 38 in a shared metre-scale chart. Includes the gravid uterine myometrium and amniotic boundary, formed lower uterine segment, occupied endocervix and continuous vaginal tract, maternal spiral-artery and placental-bed paths, and displaced bowel, bladder and diaphragm.",
+  "openScope": [
+    "Three synthetic adult maternal teaching stations, located by the physical pubic symphysis, umbilical and inferior xiphoid reference geometry. Fundal coordinates are vertical landmark comparisons, with the GA38 fundus below the xiphoid in this posture. The cohort fundal-height reference uses a tape measurement. Myometrial values and organ positions are modeled comparisons. The uterine cavity is presented as a maternal wall-and-fluid teaching model. The finite and separately enclosed maternal arterial routes represent a small placental sector with relative early narrowing. Vessel inflow crops, endocervical removal and amniotic slab trims are registered teaching controls. Clinical release remains held pending qualified review."
+  ],
+  "packageRoot": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3",
+  "canonicalRoot": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1",
+  "status": "engineering-candidate",
+  "technicalStatus": "pass",
+  "modelValidationStatus": "pass",
+  "reopenMatch": true,
+  "primarySha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3#trimester-t1-t2-t3-gravid-amniotic-uterine-cavity": {
+      "member": "outputs/scored/axial-ga22-upper-amniotic-mantle-offset.json",
+      "sourceSha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f",
+      "genuineLumenTriangles": 8505,
+      "excludedBoundaryTriangles": 3,
+      "offTargetComponents": 0,
+      "stageGA": 22,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+        "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+        "bytes": 150236
+      },
+      "mode": "enclosed",
+      "counterparts": [
+        {
+          "member": "outputs/scored/axial-ga10-upper-amniotic-mantle-offset.json",
+          "sourceSha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d",
+          "genuineLumenTriangles": 4568,
+          "excludedBoundaryTriangles": 0,
+          "offTargetComponents": 0,
+          "stageGA": 10,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          }
+        },
+        {
+          "member": "outputs/scored/sagittal-ga38-offset-amniotic-mantle-registered-slab.json",
+          "sourceSha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976",
+          "genuineLumenTriangles": 11010,
+          "excludedBoundaryTriangles": 32,
+          "offTargetComponents": 0,
+          "stageGA": 38,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+          "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+          "bytes": 150236
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/native-maternal-stage-morphometry.json",
+          "sha256": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169",
+          "bytes": 80916
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/maternal-trimester-skl2-witness.json",
+          "sha256": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d",
+          "bytes": 10648
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga22-upper-amniotic-mantle-offset.json",
+          "sha256": "a7e949d561d0ab686b1e82e77eb6cabd286bb653ab7fe85eae9643617e73e8c5",
+          "bytes": 1467
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga22.10d",
+          "sha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f",
+          "bytes": 276480
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga22.sdfb",
+          "sha256": "d18dcf12a86b9ec684d326e176dd7fa5b77dcd61070493d76d36fa328e162465",
+          "bytes": 244288
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga10-upper-amniotic-mantle-offset.json",
+          "sha256": "a62008c91f53efbc936d3f249dd80877ee3627f8ce2f9db90e5d8b2eb47bd2ac",
+          "bytes": 1466
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga10.10d",
+          "sha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d",
+          "bytes": 281984
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga10.sdfb",
+          "sha256": "c77c5adfcb8cb1e6e986017c921d384a2cd3584cc332d44e714e588dac0dcf04",
+          "bytes": 238528
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga38-offset-amniotic-mantle-registered-slab.json",
+          "sha256": "af5f9f04ac92e8cd19f873a3901de007168d51083e1abba9c9ab0a6d1495e41b",
+          "bytes": 1467
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga38.10d",
+          "sha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976",
+          "bytes": 269376
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga38.sdfb",
+          "sha256": "88498779bd3eb81a75b0703ebd9ca851a7a94af681f0f6d327d72b0857311b8b",
+          "bytes": 248896
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3#maternal-endocervical-isthmic-canal-lumen": {
+      "member": "outputs/scored/axial-ga22-endocervical-registered-mucus-removal.json",
+      "sourceSha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231",
+      "genuineLumenTriangles": 2057,
+      "excludedBoundaryTriangles": 761,
+      "offTargetComponents": 0,
+      "stageGA": 22,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+        "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+        "bytes": 150236
+      },
+      "intactPrimarySha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d",
+      "intactTissueSourceSha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078",
+      "intactTissueSection": "outputs/scored/axial-ga22-endocervical-intact-mucus.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3#endocervical-mucus-plug",
+      "qualifiedIntactTissueTriangles": 2179,
+      "sameCoordinateInterfaceProof": true,
+      "radialDepth": [
+        0,
+        0.8909550049639853
+      ],
+      "measuredRadialDepthBasis": "At the scored axial section, d is distance from the mean native mucus contour point divided by distance to the first endocervical lumen-contour hit in the same direction. The reported upper bound is the maximum mucus radius ratio within the 360 native one-degree ray samples.",
+      "independentNativeDepthEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/supervisor/maternal-native-mucus-normalized-depth.json",
+        "sha256": "705f37fe63269cea1d0564976eceba4ba44729f2b5dde166a8edbd852f1ad5ff",
+        "bytes": 1970
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+        "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+        "bytes": 150236
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+        "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+        "bytes": 150236
+      },
+      "mode": "occupied-interface",
+      "counterparts": [
+        {
+          "member": "outputs/scored/axial-ga10-endocervical-registered-mucus-removal.json",
+          "sourceSha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804",
+          "genuineLumenTriangles": 2062,
+          "excludedBoundaryTriangles": 742,
+          "offTargetComponents": 0,
+          "stageGA": 10,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          },
+          "intactPrimarySha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d",
+          "intactTissueSourceSha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6",
+          "intactTissueSection": "outputs/scored/axial-ga10-endocervical-intact-mucus.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3#endocervical-mucus-plug",
+          "qualifiedIntactTissueTriangles": 2203,
+          "sameCoordinateInterfaceProof": true,
+          "radialDepth": [
+            0,
+            0.8893178272580214
+          ],
+          "measuredRadialDepthBasis": "At the scored axial section, d is distance from the mean native mucus contour point divided by distance to the first endocervical lumen-contour hit in the same direction. The reported upper bound is the maximum mucus radius ratio within the 360 native one-degree ray samples.",
+          "independentNativeDepthEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/supervisor/maternal-native-mucus-normalized-depth.json",
+            "sha256": "705f37fe63269cea1d0564976eceba4ba44729f2b5dde166a8edbd852f1ad5ff",
+            "bytes": 1970
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          },
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          }
+        },
+        {
+          "member": "outputs/scored/axial-ga38-endocervical-registered-mucus-removal.json",
+          "sourceSha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e",
+          "genuineLumenTriangles": 2070,
+          "excludedBoundaryTriangles": 756,
+          "offTargetComponents": 0,
+          "stageGA": 38,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          },
+          "intactPrimarySha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d",
+          "intactTissueSourceSha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079",
+          "intactTissueSection": "outputs/scored/axial-ga38-endocervical-intact-mucus.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3#endocervical-mucus-plug",
+          "qualifiedIntactTissueTriangles": 2201,
+          "sameCoordinateInterfaceProof": true,
+          "radialDepth": [
+            0,
+            0.890578483095954
+          ],
+          "measuredRadialDepthBasis": "At the scored axial section, d is distance from the mean native mucus contour point divided by distance to the first endocervical lumen-contour hit in the same direction. The reported upper bound is the maximum mucus radius ratio within the 360 native one-degree ray samples.",
+          "independentNativeDepthEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/supervisor/maternal-native-mucus-normalized-depth.json",
+            "sha256": "705f37fe63269cea1d0564976eceba4ba44729f2b5dde166a8edbd852f1ad5ff",
+            "bytes": 1970
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          },
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+          "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+          "bytes": 150236
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/native-maternal-stage-morphometry.json",
+          "sha256": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169",
+          "bytes": 80916
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/maternal-trimester-skl2-witness.json",
+          "sha256": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d",
+          "bytes": 10648
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga22-endocervical-registered-mucus-removal.json",
+          "sha256": "246d4b31bc01269e5f1a80f0b849da23aa8ac04a81720d0b28413fd5c0f4178d",
+          "bytes": 1447
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga22.10d",
+          "sha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231",
+          "bytes": 1564160
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga22.sdfb",
+          "sha256": "cce8b99d7cd6af77afcd124f3695f7baaaaf2f01cf22928303807081da511b0f",
+          "bytes": 1528768
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga22.10d",
+          "sha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078",
+          "bytes": 1587456
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga22.sdfb",
+          "sha256": "7f880ed81d6d5477dde841dd665a2c1ff024bcdf6d6a0584739e1db2176a72ee",
+          "bytes": 1528768
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/mucus-occupancy-ga22.10d",
+          "sha256": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54",
+          "bytes": 26496
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga22-endocervical-intact-mucus.json",
+          "sha256": "ac67195d0e18ebf8f379ab062e9389d43af7b6c1b8b717a87883f20565e3a916",
+          "bytes": 1427
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga10-endocervical-registered-mucus-removal.json",
+          "sha256": "6ef18f865ce8ea04f0fdeda0c76de670fd52a590a5f1b199cc1a368dccdbe185",
+          "bytes": 1460
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga10.10d",
+          "sha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804",
+          "bytes": 1566464
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga10.sdfb",
+          "sha256": "53c7e9df1b4d906a66334881f57c3cc78f254bb6e4856d3b3537b69db0aec8d4",
+          "bytes": 1531072
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga10.10d",
+          "sha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6",
+          "bytes": 1589760
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga10.sdfb",
+          "sha256": "86095cb6abc5c7aabc3890e17cc82c6a94b64bbcaa4885db19c175d9b6b6bab9",
+          "bytes": 1531072
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/mucus-occupancy-ga10.10d",
+          "sha256": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025",
+          "bytes": 26496
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga10-endocervical-intact-mucus.json",
+          "sha256": "622ba60460d773191156b96ad00a1cc635cd978b413831b605fe0bf0df92346b",
+          "bytes": 1440
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga38-endocervical-registered-mucus-removal.json",
+          "sha256": "a20dd16b6cdd2a1f0d984954ef06685033e2a1b95bdaf25fdb6f4d073c274da3",
+          "bytes": 1447
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga38.10d",
+          "sha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e",
+          "bytes": 1564480
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga38.sdfb",
+          "sha256": "e2843fe332123d882681b49a55bff98bdb7ce9f7b87124a4789e461ea0e0249c",
+          "bytes": 1529920
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga38.10d",
+          "sha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079",
+          "bytes": 1587776
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga38.sdfb",
+          "sha256": "c169b88d530508d2c891eff57d049c6f688493e1559b5e1e2aa9ee97e831188b",
+          "bytes": 1529920
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/mucus-occupancy-ga38.10d",
+          "sha256": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae",
+          "bytes": 26496
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga38-endocervical-intact-mucus.json",
+          "sha256": "fe3df2a2e80fdfdb98753a5be94b35390b99292f8e84c1b86a19034f9598e697",
+          "bytes": 1427
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2:r3#uteroplacental-decidual-spiral-artery-bed-chamber": {
+      "member": "outputs/scored/sagittal-ga22-offset-decidual-spiral-chamber.json",
+      "sourceSha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a",
+      "genuineLumenTriangles": 10850,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "stageGA": 22,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+        "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+        "bytes": 150236
+      },
+      "mode": "enclosed",
+      "counterparts": [
+        {
+          "member": "outputs/scored/sagittal-ga10-offset-decidual-spiral-chamber.json",
+          "sourceSha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5",
+          "genuineLumenTriangles": 9319,
+          "excludedBoundaryTriangles": 3,
+          "offTargetComponents": 0,
+          "stageGA": 10,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          }
+        },
+        {
+          "member": "outputs/scored/sagittal-ga38-offset-decidual-spiral-chamber.json",
+          "sourceSha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012",
+          "genuineLumenTriangles": 8684,
+          "excludedBoundaryTriangles": 0,
+          "offTargetComponents": 0,
+          "stageGA": 38,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+            "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+            "bytes": 150236
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+          "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+          "bytes": 150236
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/native-maternal-stage-morphometry.json",
+          "sha256": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169",
+          "bytes": 80916
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/maternal-trimester-skl2-witness.json",
+          "sha256": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d",
+          "bytes": 10648
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga22-offset-decidual-spiral-chamber.json",
+          "sha256": "c8acff45acb54431695bfe9d005156516b0f20093cd5f66e3fd464935e5ac8f6",
+          "bytes": 1457
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga22.10d",
+          "sha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a",
+          "bytes": 1994112
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga22.sdfb",
+          "sha256": "f9afe04bdf997cfac241ff8354640c722b892a5254a91222be1405df878537a9",
+          "bytes": 1955008
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga10-offset-decidual-spiral-chamber.json",
+          "sha256": "87dd57c773c199651a88f59cf2366a4c755bca87619de9e4be9cab588a8af3bb",
+          "bytes": 1456
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga10.10d",
+          "sha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5",
+          "bytes": 1923776
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga10.sdfb",
+          "sha256": "2523e56c3e7e0eff41f80f006da066b4d0dcee9e8037e6e1f6352ee3380a2292",
+          "bytes": 1884736
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga38-offset-decidual-spiral-chamber.json",
+          "sha256": "97fd9d969578d85524d7d3fc96e7d29a845f348a8d4a2bc13650e3b495095c55",
+          "bytes": 1457
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga38.10d",
+          "sha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012",
+          "bytes": 2007168
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga38.sdfb",
+          "sha256": "45fba3846113e2a6a54235cf46716a3d8142ddbd5ae16dd06064ab672105a817",
+          "bytes": 1964224
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "midsagittal-t1-t2-t3-fundal-elevation-and-cervix": {
+      "member": "outputs/controls/midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "reason": "The whole exact median cuts central GA22. Two same-frame sagittal companions at X \u00e2\u02c6\u20190.405 and +0.405 m show GA10 and GA38 with the same absolute Y axis."
+    },
+    "coronal-gravid-uterus-placental-bed-and-viscera": {
+      "member": "outputs/controls/coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "reason": "Exact whole-chart coronal registration. Individual placenta-bed and amniotic contours are isolated in the separately named offset sections."
+    },
+    "axial-third-trimester-lower-uterine-segment": {
+      "member": "outputs/controls/axial-third-trimester-lower-uterine-segment.json",
+      "reason": "Axial Y +0.016 m at the modeled term lower segment. The other time stations share this physical plane."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/selection.json",
+      "sha256": "4021aebefb02e8d4d6da0b17480c4e3d3423d5265c25882f0c55625ef6d6e167",
+      "bytes": 7467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.hmc",
+      "sha256": "4e11d239215bf538a27794e8b5eb504f7a9807b770990710c648f93b4475ff6e",
+      "bytes": 82343169
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/strict/maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.hmc",
+      "sha256": "4e11d239215bf538a27794e8b5eb504f7a9807b770990710c648f93b4475ff6e",
+      "bytes": 82343169
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/repack.vibe",
+      "sha256": "f5474a4cab80707376bf387b60a6291468129b5a701c3b6f10e05ddce8039ce7",
+      "bytes": 5917
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/preview/review-receipt.json",
+      "sha256": "b4211f5452e9de2c7225bb6163d317cc87b60b82afdd346678313c275768af40",
+      "bytes": 4099
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/topology-and-openings.json",
+      "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+      "bytes": 150236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/native-maternal-stage-morphometry.json",
+      "sha256": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169",
+      "bytes": 80916
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/maternal-trimester-skl2-witness.json",
+      "sha256": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d",
+      "bytes": 10648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/hmc-member-sha256.json",
+      "sha256": "0d545f5c0e5d020a92414b33ca0e009dfee146c2dd3ef8900f41763f796b2ad0",
+      "bytes": 9569
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/semantic-parity.json",
+      "sha256": "5ac09430e831003552ee5e5b184855d333f6f7c74d590d0ad969ce38c8784708",
+      "bytes": 25719
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/native-model-validation-receipt.json",
+      "sha256": "0298dc44e2f9e92a4f3e5413b511085f115b37887d6a0dc380afedf6e35360d8",
+      "bytes": 5791
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/verify-outputs.log",
+      "sha256": "8c16f7bb992963e9a95392db8db0f618ea72db506b103fcb3a0657ddd61116de",
+      "bytes": 8538
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/strict-reopen.log",
+      "sha256": "13cc099120a56b5ae2ac736f270422b9791014469e4fe8409ed5ccc48ba4c701",
+      "bytes": 755
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/model-parameter-ledger.json",
+      "sha256": "a2f456e94f7a4fe3ec28d8fc2b46c4e6a0ab5da09196b3e4ac30c316558531ee",
+      "bytes": 8581
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/preview/front-view-assumed.png",
+      "sha256": "a38b2f5518e0650f01e2ff5b82493fbc6bd8e9178cae5023698f66dec8795563",
+      "bytes": 311640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/preview/side-view-assumed.png",
+      "sha256": "8a2c7f45a85cd17ed65f00283a36681162e7f4c946a30174ecb859d0e848691d",
+      "bytes": 220565
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/preview/three-quarter-view-assumed.png",
+      "sha256": "3d0f32530477bb708658fb00ee61a9343b0c6fdb2de12a332a70306a7ad025f6",
+      "bytes": 372617
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.10d",
+      "sha256": "259c41ec1efb046135782bf789e640f50e9ab955322b68130883e09bddc3ab9d",
+      "bytes": 1580608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/whole-56-signed-sampling-surface.10d",
+      "sha256": "f600c37a7c73ee225253a0dcf0e78a486b93d3f027ca810bcbeaf8252a545a70",
+      "bytes": 448832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.sdfb",
+      "sha256": "dfadedae182a36210fcb4abfde92d9dfc104f873c279f437f9481be3a8093fbd",
+      "bytes": 381376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/controls/axial-third-trimester-lower-uterine-segment.json",
+      "sha256": "820e197964ca6c573ee46fa02d3ec8295063ed95f36dc118590a45df74812d7a",
+      "bytes": 1065
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/controls/coronal-gravid-uterus-placental-bed-and-viscera.json",
+      "sha256": "b3c8e2067aa31036887f8bfd748fbd45a9fa9700700963f0bbb9779030ec11f1",
+      "bytes": 1063
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/controls/midsagittal-t1-t2-t3-fundal-elevation-and-cervix.json",
+      "sha256": "0cc11a591f62b84790f041ff1ea75998c2136b9f6ad9adae9c3441d9ba4b0e27",
+      "bytes": 1418
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/controls/sagittal-ga10-registered-stage-fundus-and-cervix.json",
+      "sha256": "78be01e6d8ff1125b4706329ea6def55274d846e6c23f6ded9e6ae6d1b4a9081",
+      "bytes": 1415
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/controls/sagittal-ga38-registered-stage-fundus-and-cervix.json",
+      "sha256": "026e6f7d2ba7c0cd07a9c27cea584d7557087504a6666fe2041f63a1ebed57ac",
+      "bytes": 1424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/whole.vibe",
+      "sha256": "3a2302f002e4a536b3c234ea45d515b16294e5cdfcf8f729e8ab4f8287dffc0f",
+      "bytes": 3621135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga10.10d",
+      "sha256": "dfd6f1a3307425d65f03bcf7c6f596037604bb12af830d946cdbe2a184a3852d",
+      "bytes": 281984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga10.sdfb",
+      "sha256": "c77c5adfcb8cb1e6e986017c921d384a2cd3584cc332d44e714e588dac0dcf04",
+      "bytes": 238528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga10-upper-amniotic-mantle-offset.json",
+      "sha256": "a62008c91f53efbc936d3f249dd80877ee3627f8ce2f9db90e5d8b2eb47bd2ac",
+      "bytes": 1466
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/amnion-ga10.vibe",
+      "sha256": "03b9f5fe3a362b148ebbe43fcf08cec03bfb1a94d01433897d464b0f930bfc4a",
+      "bytes": 74748
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga10.10d",
+      "sha256": "038c1146d656002bf7562e6a4c04cf39447b8e10597f439fbb100022d06e7804",
+      "bytes": 1566464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga10.sdfb",
+      "sha256": "53c7e9df1b4d906a66334881f57c3cc78f254bb6e4856d3b3537b69db0aec8d4",
+      "bytes": 1531072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga10-endocervical-registered-mucus-removal.json",
+      "sha256": "6ef18f865ce8ea04f0fdeda0c76de670fd52a590a5f1b199cc1a368dccdbe185",
+      "bytes": 1460
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/canal-ga10.vibe",
+      "sha256": "029f213436a07472cc99410e42c36625d9e615196dd5edaa79397ae26c20a3c8",
+      "bytes": 58318
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga10.10d",
+      "sha256": "8538fcd868115cd7016df78283dd835cb07978f9ba2eaeae4d8dc8a29ebfbbe6",
+      "bytes": 1589760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/mucus-occupancy-ga10.10d",
+      "sha256": "7ab2cd3b5e65a11ee99dfa27b8a09fab1007c46a5e73a9714431f2545ac2a025",
+      "bytes": 26496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga10.sdfb",
+      "sha256": "86095cb6abc5c7aabc3890e17cc82c6a94b64bbcaa4885db19c175d9b6b6bab9",
+      "bytes": 1531072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga10-endocervical-intact-mucus.json",
+      "sha256": "622ba60460d773191156b96ad00a1cc635cd978b413831b605fe0bf0df92346b",
+      "bytes": 1440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/intact-ga10.vibe",
+      "sha256": "26d91ae9b740aad531d4fdcb6411f8b7e7f509eb8c47f6104de0e182ba9f260a",
+      "bytes": 163006
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga10.10d",
+      "sha256": "9513293ad85a326c04a33a330bf2ad884ad858bdf47c2f85d08e1f124f75ddc5",
+      "bytes": 1923776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga10.sdfb",
+      "sha256": "2523e56c3e7e0eff41f80f006da066b4d0dcee9e8037e6e1f6352ee3380a2292",
+      "bytes": 1884736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga10-offset-decidual-spiral-chamber.json",
+      "sha256": "87dd57c773c199651a88f59cf2366a4c755bca87619de9e4be9cab588a8af3bb",
+      "bytes": 1456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/bed-ga10.vibe",
+      "sha256": "3f5277c9f3613b248b1250741e34b53b53e511077afafb526c257182a202b458",
+      "bytes": 186304
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga22.10d",
+      "sha256": "8dfd045283e7c1522ed3010c53de6949e5bd4e3941094a421ce74b8b0730816f",
+      "bytes": 276480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga22.sdfb",
+      "sha256": "d18dcf12a86b9ec684d326e176dd7fa5b77dcd61070493d76d36fa328e162465",
+      "bytes": 244288
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga22-upper-amniotic-mantle-offset.json",
+      "sha256": "a7e949d561d0ab686b1e82e77eb6cabd286bb653ab7fe85eae9643617e73e8c5",
+      "bytes": 1467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/amnion-ga22.vibe",
+      "sha256": "b702401034c4b9cd299422d7146ba5eaf1930847c8fd3c4e0c7330bb3ef1c8a3",
+      "bytes": 47851
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga22.10d",
+      "sha256": "19ae2dc157ea46f7b41193f1cabe40d37606f5b2a627b22bf2ab3f695c1f3231",
+      "bytes": 1564160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga22.sdfb",
+      "sha256": "cce8b99d7cd6af77afcd124f3695f7baaaaf2f01cf22928303807081da511b0f",
+      "bytes": 1528768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga22-endocervical-registered-mucus-removal.json",
+      "sha256": "246d4b31bc01269e5f1a80f0b849da23aa8ac04a81720d0b28413fd5c0f4178d",
+      "bytes": 1447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/canal-ga22.vibe",
+      "sha256": "00aa5e3bbc93896a12309939927e38924df20693024bd587343c85c5f0f659bc",
+      "bytes": 59462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga22.10d",
+      "sha256": "35caf5173286cc036a6d5459508049fc38f07176d6a74d8c3fd26b2bd0eee078",
+      "bytes": 1587456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/mucus-occupancy-ga22.10d",
+      "sha256": "3faa7ee58576dccdd973b39d432c30b119aa4f82affa82b55c378457caf65e54",
+      "bytes": 26496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga22.sdfb",
+      "sha256": "7f880ed81d6d5477dde841dd665a2c1ff024bcdf6d6a0584739e1db2176a72ee",
+      "bytes": 1528768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga22-endocervical-intact-mucus.json",
+      "sha256": "ac67195d0e18ebf8f379ab062e9389d43af7b6c1b8b717a87883f20565e3a916",
+      "bytes": 1427
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/intact-ga22.vibe",
+      "sha256": "a32c8b2fa6ef49f8896e28ac6db676ec970d85da3408cc865998f3fd157e1c3d",
+      "bytes": 151734
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga22.10d",
+      "sha256": "b61b873d14f82cfbd738ba0af24321e8d9e7f37a6df1c874585244cbe15cd53a",
+      "bytes": 1994112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga22.sdfb",
+      "sha256": "f9afe04bdf997cfac241ff8354640c722b892a5254a91222be1405df878537a9",
+      "bytes": 1955008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga22-offset-decidual-spiral-chamber.json",
+      "sha256": "c8acff45acb54431695bfe9d005156516b0f20093cd5f66e3fd464935e5ac8f6",
+      "bytes": 1457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/bed-ga22.vibe",
+      "sha256": "9f7edf45446bc4b1902772689b9ef908081c2ae1f9c594b02ca8fcaf1edb2b7e",
+      "bytes": 182186
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga38.10d",
+      "sha256": "1724af34482a497b234e7b381d6c5875621ca0233b3681412add13e1b734f976",
+      "bytes": 269376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/amnion-ga38.sdfb",
+      "sha256": "88498779bd3eb81a75b0703ebd9ca851a7a94af681f0f6d327d72b0857311b8b",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga38-offset-amniotic-mantle-registered-slab.json",
+      "sha256": "af5f9f04ac92e8cd19f873a3901de007168d51083e1abba9c9ab0a6d1495e41b",
+      "bytes": 1467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/amnion-ga38.vibe",
+      "sha256": "9a8d85330fe4d2238dc7b0989f82c557395003468897a6735719bbfe24942a5f",
+      "bytes": 23231
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga38.10d",
+      "sha256": "1d4ab3baacf3be216c25248d9a316eb2ed539d0e9a084c0c1e16cfdce512ab0e",
+      "bytes": 1564480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/canal-ga38.sdfb",
+      "sha256": "e2843fe332123d882681b49a55bff98bdb7ce9f7b87124a4789e461ea0e0249c",
+      "bytes": 1529920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga38-endocervical-registered-mucus-removal.json",
+      "sha256": "a20dd16b6cdd2a1f0d984954ef06685033e2a1b95bdaf25fdb6f4d073c274da3",
+      "bytes": 1447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/canal-ga38.vibe",
+      "sha256": "1c97a3449394e57252edc8b12c51e1e2d3cfb324908923ee740db5c984f83eaa",
+      "bytes": 56910
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga38.10d",
+      "sha256": "0d35f0395780cabbf465dd3efd4507b6665ff4cdc1425334edff6c86c6c7f079",
+      "bytes": 1587776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/mucus-occupancy-ga38.10d",
+      "sha256": "eae2a66e9f0b58d7e319918aead10967f8274dc318da70a6c26734cb701aa3ae",
+      "bytes": 26496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/intact-ga38.sdfb",
+      "sha256": "c169b88d530508d2c891eff57d049c6f688493e1559b5e1e2aa9ee97e831188b",
+      "bytes": 1529920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/axial-ga38-endocervical-intact-mucus.json",
+      "sha256": "fe3df2a2e80fdfdb98753a5be94b35390b99292f8e84c1b86a19034f9598e697",
+      "bytes": 1427
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/intact-ga38.vibe",
+      "sha256": "7e645ff6a0319ee24bd387009cca126609d10b2f8a0ba89b3240d8d0c3e93ad4",
+      "bytes": 159068
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga38.10d",
+      "sha256": "205a5e10221e7409b6424eea14ee7c5f5b36a99f330d3f81d623fe51bfc22012",
+      "bytes": 2007168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/bed-ga38.sdfb",
+      "sha256": "45fba3846113e2a6a54235cf46716a3d8142ddbd5ae16dd06064ab672105a817",
+      "bytes": 1964224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/scored/sagittal-ga38-offset-decidual-spiral-chamber.json",
+      "sha256": "97fd9d969578d85524d7d3fc96e7d29a845f348a8d4a2bc13650e3b495095c55",
+      "bytes": 1457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/authoring/bed-ga38.vibe",
+      "sha256": "9bc5dc01716c2401a12845669df79ee9510ab8ac3cd8c170222c300a8d4bd58e",
+      "bytes": 122314
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/registered-panels/maternal-ga10-same-scale.10d",
+      "sha256": "8a0babc7991b05033f9ffb36a9756eb77c8daa4e69dfd53bd42c266b297461d5",
+      "bytes": 398784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/registered-panels/maternal-ga22-same-scale.10d",
+      "sha256": "a80d0a6944f6a0e4736183f7f1b811b9570d175597bda355c308eea8aa7f5cc3",
+      "bytes": 399104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/registered-panels/maternal-ga38-same-scale.10d",
+      "sha256": "616f2611172138ffaf46d39cbb782da1fb927eda7fc6d17eb63ac7d6603b25b5",
+      "bytes": 400448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/element.n3",
+      "sha256": "331bd6614fcbfe163e7bba47a65c7e2d4b5e02c3cbd0a1246bb32807fcc0bf27",
+      "bytes": 51264
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/element.shacl.ttl",
+      "sha256": "705ffb123f967b3fbd32fce3bc4c2eefd401f2c963295b00d22c86a8f4e8c824",
+      "bytes": 939
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/element.rules.n3",
+      "sha256": "a4dc022ae8fa991f0aed4266f42ae064712be6b45f6d9b74275703491b2d682a",
+      "bytes": 607
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/element.shex",
+      "sha256": "d478809147ffb216baf5f2ee08f60f38f8c711449fa74f9bf7dd0346f0d4401f",
+      "bytes": 330
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/manifest.q42.yaml",
+      "sha256": "da9e34c5fa7fe561210b6ee5b740e9102fe439c4e042c5bb8660c06c9c84605e",
+      "bytes": 919
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/element.q42",
+      "sha256": "f6452b969bc1dff6d8cc23a1349079d88207f1f86ad5650e2827f73ef9233c79",
+      "bytes": 11980
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/maternal-first-second-third-trimester-gravid-uterine-expansion-myometrium-decidua-placental-bed-cervical-canal-and-visceral-displacement-series-skl2.q42",
+      "sha256": "eb92b755e824a395ee38cf85870d1e8cad025f0bb6e4a77145b23dd856282b43",
+      "bytes": 11980
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/native-maternal-stage-morphometry.json",
+      "sha256": "559c3c2306ada25045f6503d5c218177a2052946e63f22922907c346b1550169",
+      "bytes": 80916
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/topology-and-openings.json",
+      "sha256": "1c511330c018703be8d602a9347124ac44f0ae7e0859050ea485aea163a2b04c",
+      "bytes": 150236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/maternal-trimester-skl2-witness.json",
+      "sha256": "5177b818e3bbcbeaaaf7caf9130a656b4155da68db3e73a55e89cac99196ba5d",
+      "bytes": 10648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/semantic-parity.json",
+      "sha256": "5ac09430e831003552ee5e5b184855d333f6f7c74d590d0ad969ce38c8784708",
+      "bytes": 25719
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/source-evidence/native-mucus-normalized-depth.json",
+      "sha256": "705f37fe63269cea1d0564976eceba4ba44729f2b5dde166a8edbd852f1ad5ff",
+      "bytes": 1970
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/depth-r1/export/registered-stations-and-routes.json",
+      "sha256": "897809e783097a7ce474e27d9bd5e9854f22e7c0b3b0f02609732a53c35a68e8",
+      "bytes": 29862
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/author.py",
+      "sha256": "303cdff177e2c9b04795ee06ab8737453f5e9ddff6f40b57b3313b9b0206d425",
+      "bytes": 24151
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/local_carriers.py",
+      "sha256": "3b8613a40844368f1d9a51926a59c4764fbd4a3099b6139128070e941bbe3b06",
+      "bytes": 6454
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/measure.py",
+      "sha256": "11f01333d0b09ccb08e3fc360e4af434ee3d2ce9f8382b6ab2f9159641ecd0a8",
+      "bytes": 7908
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/native_cut_evidence_measured_depth.py",
+      "sha256": "2b0ce94fb09b40ff8c1a13892b970a2d259aa366c18e44d4936d5884f7eaf394",
+      "bytes": 9214
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/package_measured_depth.py",
+      "sha256": "7d04503d0b0f887f7ab428a2fa12dcabe85f4bdc230884c4e9e5abe9a8b68ebb",
+      "bytes": 22201
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/physical.py",
+      "sha256": "eae3587024465047fb4c482fa42124f2b13267764f3aeb8d0cb7e9fef3bdbcab",
+      "bytes": 1691
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/cap_geometry.py",
+      "sha256": "bbcc1611edb0de81cccd35b93f4a4af36a68e4988f6a1f507c18f5dbbc2f048d",
+      "bytes": 8888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/maternal-stages-t1-t2-t3-complete-r3/native_helpers.py",
+      "sha256": "1e4a828e4fdc933e945f598173f6f9e14b57942728c67ea638215dd4cd0e2a5e",
+      "bytes": 25224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave59/dig-enteric-wall-r2/author.py",
+      "sha256": "6730412695aa7654062e69a7164cc4980c51338a4cfcbbc7d1333dc970e8ff58",
+      "bytes": 69094
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave62/maternal-gravid-uterus-r2/canonical/export/element.q42",
+      "sha256": "8898d6819409ddc821fc517ce349b335f9487e61c9315df40891790ebfcdabf2",
+      "bytes": 9325
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-83-dispatch/wave-roster.json",
+      "sha256": "60ff729f2b77f9ab0434d0cbb4816ecff2263a9638bba2f0d335540071c04fbb",
+      "bytes": 16324
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/active-release.json",
+      "sha256": "d75d97ab705df4c70c40bf0634885baf2f98b52a57695ae00f0270c97ae2ed74",
+      "bytes": 1233139
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-83-dispatch/regional-sources.json",
+      "sha256": "b57c7f31a48e139f74f58775c70d43c7d5e51d8026d31e0d6dbfcf81dd14bea4",
+      "bytes": 11018
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.10d",
+      "sha256": "00fd1c93ff3d147ac3098efca136a06a54562c4f11109f25c023bbf10456cc34",
+      "bytes": 458048
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.hmc",
+      "sha256": "1b0959c76bfcb54f0324cb9d80c0f15bb8ec504ce6dfe290ee2e987d3ff59baf",
+      "bytes": 9973793
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.sdfb",
+      "sha256": "9ba79652b621ab80bd3e5576e4c1b979c9cdd52e842b60694229abeafcecae1e",
+      "bytes": 323776
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2/element.q42",
+      "sha256": "8898d6819409ddc821fc517ce349b335f9487e61c9315df40891790ebfcdabf2",
+      "bytes": 9325
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3-r2/maternal-gravid-uterus-myometrium-decidua-cervical-canal-and-placental-bed-t1-t2-t3.q42",
+      "sha256": "463449fb5e1ca4a3a591d6f7957462236787745817afe06af616bdbd44f4b0c5",
+      "bytes": 9325
+    }
+  ]
+}
